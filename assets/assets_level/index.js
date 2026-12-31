@@ -1,0 +1,22 @@
+System.register("chunks:///_virtual/assets_level",["./TeaShopCharacter.ts"],(function(){return{setters:[null],execute:function(){}}}));
+
+System.register("chunks:///_virtual/TeaShopCharacter.ts",["./rollupPluginModLoBabelHelpers.js","cc","./LevelBackgroundBehaviour.ts"],(function(t){var i,e,s,n,o,a,l,h;return{setters:[function(t){i=t.applyDecoratedDescriptor,e=t.initializerDefineProperty},function(t){s=t.cclegacy,n=t.Animation,o=t.Node,a=t._decorator,l=t.UIOpacity},function(t){h=t.LevelBackgroundBehaviour}],execute:function(){var r,p,u,c,m,y,d,f,v,b,x,S,g,A,O;s._RF.push({},"f0d4fnH795PL7tzTebEz0Ov","TeaShopCharacter",void 0);const{ccclass:w,property:I}=a,T="TeaShop_AnxiousShake",z="TeaShop_Anxious",E="TeaShop_Success";t("TeaShopCharacter",(r=w("TeaShopCharacter"),p=I(n),u=I(o),c=I(o),m=I(o),y=I(o),d=I({tooltip:"启用时自动进入焦急状态。关闭后可由关卡脚本主动控制。"}),r((b=i((v=class extends h{constructor(...t){super(...t),e(this,"animation",b,this),e(this,"characterArt",x,this),e(this,"anxious",S,this),e(this,"happy",g,this),e(this,"stars",A,this),e(this,"playAnxiousOnLoad",O,this),this.poses=[],this.state="anxious",this.completion=null}onLoad(){var t,i;const e=[this.characterArt,this.anxious,this.happy,...(null==(t=this.stars)?void 0:t.children)||[]];this.poses=e.filter((t=>!!t)).map((t=>({node:t,position:t.position.clone(),scale:t.scale.clone(),euler:t.eulerAngles.clone()}))),null==(i=this.animation)||i.on(n.EventType.FINISHED,this.onAnimationFinished,this)}onEnable(){this.playAnxiousOnLoad&&this.showAnxious()}onDisable(){var t;this.completion=null,null==(t=this.animation)||t.stop()}onDestroy(){var t;null==(t=this.animation)||t.off(n.EventType.FINISHED,this.onAnimationFinished,this)}showAnxious(t){var i;this.completion=t??null,this.resetPose(),this.state="anxious",this.setOpacity(this.anxious,255),this.setOpacity(this.happy,0),null!=(i=this.animation)&&i.getState(T)?this.animation.play(T):(this.showIdle(),this.complete())}playSuccess(t){var i;this.completion=t??null,this.resetPose(),this.state="success",this.setOpacity(this.anxious,255),this.setOpacity(this.happy,0),null!=(i=this.animation)&&i.getState(E)?this.animation.play(E):this.complete()}onEditorInit(t){this.showIdle()}onGameStart(t,i){this.showAnxious(i)}onGameWin(t,i){this.playSuccess(i)}onGameFail(t,i){this.showIdle(),i()}onGameResume(t,i){this.showIdle(),i()}onBackgroundCancel(){var t;this.completion=null,null==(t=this.animation)||t.stop()}showIdle(){var t;this.resetPose(),this.state="anxious",this.setOpacity(this.anxious,255),this.setOpacity(this.happy,0),null!=(t=this.animation)&&t.getState(z)&&this.animation.play(z)}complete(){const t=this.completion;this.completion=null,null==t||t()}onAnimationFinished(t,i){var e,s;if("anxious"===this.state&&i.name===T)return null==(s=this.animation)||s.play(z),void this.complete();"success"===this.state&&i.name===E&&(this.state="happy",this.setOpacity(this.anxious,0),this.setOpacity(this.happy,255),null==(e=this.animation)||e.play("TeaShop_Happy"),this.complete())}resetPose(){var t,i;null==(t=this.animation)||t.stop();for(const t of this.poses)t.node.setPosition(t.position),t.node.setScale(t.scale),t.node.setRotationFromEuler(t.euler);null==(i=this.stars)||i.children.forEach((t=>this.setOpacity(t,0)))}setOpacity(t,i){const e=null==t?void 0:t.getComponent(l);e&&(e.opacity=i)}}).prototype,"animation",[p],{configurable:!0,enumerable:!0,writable:!0,initializer:function(){return null}}),x=i(v.prototype,"characterArt",[u],{configurable:!0,enumerable:!0,writable:!0,initializer:function(){return null}}),S=i(v.prototype,"anxious",[c],{configurable:!0,enumerable:!0,writable:!0,initializer:function(){return null}}),g=i(v.prototype,"happy",[m],{configurable:!0,enumerable:!0,writable:!0,initializer:function(){return null}}),A=i(v.prototype,"stars",[y],{configurable:!0,enumerable:!0,writable:!0,initializer:function(){return null}}),O=i(v.prototype,"playAnxiousOnLoad",[d],{configurable:!0,enumerable:!0,writable:!0,initializer:function(){return!0}}),f=v))||f));s._RF.pop()}}}));
+
+(function(r) {
+  r('virtual:///prerequisite-imports/assets_level', 'chunks:///_virtual/assets_level'); 
+})(function(mid, cid) {
+    System.register(mid, [cid], function (_export, _context) {
+    return {
+        setters: [function(_m) {
+            var _exportObj = {};
+
+            for (var _key in _m) {
+              if (_key !== "default" && _key !== "__esModule") _exportObj[_key] = _m[_key];
+            }
+      
+            _export(_exportObj);
+        }],
+        execute: function () { }
+    };
+    });
+});

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tidy House</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="arecomp-network" content="block">
+<meta name="arecomp-size" content='{"width":720,"height":1560}'>
+<link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%;background:#111;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none}
+#GameDiv{position:absolute;inset:0;margin:auto;width:min(100vw,calc(100vh * 720 / 1560));height:100%}
+#Cocos3dGameContainer{width:100%;height:100%}
+#GameCanvas{display:block;width:100%;height:100%;outline:0}
+#status{position:absolute;inset:auto 0 45%;text-align:center;color:#bbb;font:15px system-ui,sans-serif;white-space:pre-wrap;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="GameDiv"><div id="Cocos3dGameContainer"><canvas id="GameCanvas" tabindex="0"></canvas></div></div>
+<div id="status">Loading…</div>
+<script src="src/system.bundle.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>
